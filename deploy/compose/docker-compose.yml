@@ -9,7 +9,7 @@ name: loki-vl-proxy
 
 services:
   victorialogs:
-    image: victoriametrics/victoria-logs:v1.54.0
+    image: victoriametrics/victoria-logs:v1.55.0@sha256:7bec543b83cbff641e4b568c6f28d8e9cd779e4eab3add9f8806c32af23ea1e1
     command: ["-storageDataPath=/vlogs", "-retentionPeriod=7d"]
     ports: ["9428:9428"]
     volumes: ["vlogs:/vlogs"]

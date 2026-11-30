@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 env:
-  VICTORIALOGS_VERSION: v1.54.0
+  VICTORIALOGS_VERSION: v1.55.0
 
 jobs:
   test:
